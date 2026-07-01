@@ -168,7 +168,7 @@ p.note { display: none; }
 
 <div class="media-container">
 
-<h2><span class="yellow">2026Jun29、ダラス近郊の観光情報<br>↓クリックで画像集に飛びます</span></h2>
+<h2><span class="yellow">2026Jun29、ダラス近郊の観光情報<br>↓青文字はクリックで画像集に飛びます</span></h2>
 <a href="https://photos.google.com/share/AF1QipMaNoU7FSmZKWeJWIC4z_PRCq9Rfnef2qjbUszcjldnN-zSS-vT8nzZ--dInfQupg?key=ay1CMEVieTc4Ynl3UEhVLXhpNHlEbDJjOFFZd1Bn" target="_blank"><img src="20260701_001.png" alt="サンプル画像" class="responsive-media"></a>
 <a href="https://photos.google.com/share/AF1QipMXq1TH_k95EmYgYrxzNj46wjnADuhfCE7aR3drzpACXrcVqjnqsgpHnRNrYRizsg?key=MUhSRTBIUUI0V2NOTjNjb2g4c2VOODBCeGlmeDBB" target="_blank"><img src="20260701_002.png" alt="サンプル画像" class="responsive-media"></a>
 <a href="https://photos.google.com/share/AF1QipMG4n_GROyCBnri4jPIlOwFFvJ6u7Cu4vMdu-yi1xV_GVPN9p9L95ddWwZwgEeXOg?key=SjVjc3Y0OE1mTVI3V0lMbGMzNlpwNkNrUGExQlNn" target="_blank"><img src="20260701_003.png" alt="サンプル画像" class="responsive-media"></a>
@@ -198,7 +198,7 @@ p.note { display: none; }
 <a href="20260701_016.jpg" target="_blank"><img src="20260701_016.jpg" alt="サンプル画像" class="responsive-media"></a>
 <a href="20260701_017.jpg" target="_blank"><img src="20260701_017.jpg" alt="サンプル画像" class="responsive-media"></a>
 
-<h2><span class="yellow">↓クリックで画像集に飛びます</span></h2>
+<h2><span class="yellow">↓青文字はクリックで画像集に飛びます</span></h2>
 <a href="https://photos.google.com/share/AF1QipPIPcmGVO4twFjcnr_zNLS2Y7rlSrIqndIVOnZdhCCFj9JSejxJnEw86L_-x_gJZQ?key=ckVUTFlGYnI5WUVxWWFFRkoxbXZoLXk1RWNGbHl3" target="_blank"><img src="20260701_005.png" alt="サンプル画像" class="responsive-media"></a>
 <a href="https://photos.google.com/share/AF1QipOujOA867DjMBfD0y29gXBgydspD4k8keEp7F__5buNfhfJK2zdNKg8kodZRtjMyA?key=bEVXM2dzalliam5sMjZ4aTQ0c2g1ZzRSZUFXLTFB" target="_blank"><img src="20260701_006.png" alt="サンプル画像" class="responsive-media"></a>
 <a href="20260701_007.png" target="_blank"><img src="20260701_007.png" alt="サンプル画像" class="responsive-media"></a>
